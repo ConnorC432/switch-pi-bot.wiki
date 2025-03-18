@@ -1,2 +1,0 @@
-### BDSP
-Egg Hatcher
